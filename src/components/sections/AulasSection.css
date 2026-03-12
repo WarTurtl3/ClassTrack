@@ -1,0 +1,65 @@
+﻿.aulas-section {
+  margin-top: 16px;
+  background: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.aulas-title {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+}
+
+.aulas-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(120px, 1fr));
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.day-column {
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 10px;
+  min-height: 220px;
+}
+
+.day-title {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.time-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 6px;
+}
+
+.time-item {
+  background: #dbeafe;
+  border: 1px solid #93c5fd;
+  border-radius: 8px;
+  padding: 6px 8px;
+  display: grid;
+  gap: 2px;
+  font-size: 0.85rem;
+}
+
+.lesson-time {
+  font-weight: 700;
+}
+
+.lesson-student {
+  color: #1f2937;
+}
+
+.empty-day {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
