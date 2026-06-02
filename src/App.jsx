@@ -21,7 +21,7 @@ function App() {
     try {
       const response = await fetch(`${API_BASE_URL}/students`);
       if (!response.ok) {
-        throw new Error("Nao foi possivel carregar os alunos.");
+        throw new Error("Não foi possível carregar os alunos.");
       }
       const data = await response.json();
       setStudents(data);

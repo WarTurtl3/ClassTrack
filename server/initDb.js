@@ -7,7 +7,7 @@ db.exec(`
     name TEXT NOT NULL,
     class_duration_minutes INTEGER NOT NULL DEFAULT 60,
     monthly_amount REAL NOT NULL DEFAULT 0,
-    study_focus TEXT NOT NULL DEFAULT 'Sem conteudo definido.',
+    study_focus TEXT NOT NULL DEFAULT 'Sem conteúdo definido.',
     created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
   );
 `);

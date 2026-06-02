@@ -15,7 +15,7 @@ function TopDashboard({ activeSection, onSectionChange, onNewStudentClick }) {
         </button>
       </div>
 
-      <nav className="dashboard-sections" aria-label="Secoes principais">
+      <nav className="dashboard-sections" aria-label="Seções principais">
         {DASHBOARD_SECTIONS.map((section) => (
           <button
             key={section.id}

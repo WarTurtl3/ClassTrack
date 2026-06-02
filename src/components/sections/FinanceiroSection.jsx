@@ -109,8 +109,8 @@ function FinanceiroSection({ students }) {
                 <tr>
                   <th>Aluno</th>
                   <th>Aulas/semana</th>
-                  <th>Duracao</th>
-                  <th>Horas/mes (aprox.)</th>
+                  <th>Duração</th>
+                  <th>Horas/mês (aprox.)</th>
                   <th>Valor por hora/aula</th>
                 </tr>
               </thead>

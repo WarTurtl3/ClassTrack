@@ -4,7 +4,7 @@
     name: "Ana Souza",
     classDurationMinutes: 60,
     monthlyAmount: 640,
-    studyFocus: "Simple Present e conversacao basica.",
+    studyFocus: "Simple Present e conversação básica.",
     schedule: [
       { day: "Segunda", time: "08:00" },
       { day: "Quinta", time: "19:30" }
@@ -15,9 +15,9 @@
     name: "Carlos Lima",
     classDurationMinutes: 50,
     monthlyAmount: 900,
-    studyFocus: "Preparacao para entrevistas em ingles.",
+    studyFocus: "Preparação para entrevistas em inglês.",
     schedule: [
-      { day: "Terca", time: "09:00" },
+      { day: "Terça", time: "09:00" },
       { day: "Quarta", time: "18:00" },
       { day: "Sexta", time: "16:00" }
     ]
@@ -27,9 +27,9 @@
     name: "Julia Rocha",
     classDurationMinutes: 90,
     monthlyAmount: 520,
-    studyFocus: "Revisao de grammar e listening.",
+    studyFocus: "Revisão de grammar e listening.",
     schedule: [
-      { day: "Sabado", time: "09:00" }
+      { day: "Sábado", time: "09:00" }
     ]
   }
 ];

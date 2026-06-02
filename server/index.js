@@ -56,12 +56,12 @@ app.post("/api/students", (req, res) => {
     name,
     classDurationMinutes = 60,
     monthlyAmount = 0,
-    studyFocus = "Sem conteudo definido.",
+    studyFocus = "Sem conteúdo definido.",
     schedule = []
   } = req.body;
 
   if (!id || !name) {
-    return res.status(400).json({ message: "Campos obrigatorios: id e name." });
+    return res.status(400).json({ message: "Campos obrigatórios: id e name." });
   }
 
   const insertStudent = db.prepare(`
@@ -100,7 +100,7 @@ app.put("/api/students/:id", (req, res) => {
 
   const existing = db.prepare("SELECT id FROM students WHERE id = ?").get(id);
   if (!existing) {
-    return res.status(404).json({ message: "Aluno nao encontrado." });
+    return res.status(404).json({ message: "Aluno não encontrado." });
   }
 
   const updateStudent = db.prepare(`
@@ -148,7 +148,7 @@ app.delete("/api/students/:id", (req, res) => {
 
   const result = db.prepare("DELETE FROM students WHERE id = ?").run(id);
   if (result.changes === 0) {
-    return res.status(404).json({ message: "Aluno nao encontrado." });
+    return res.status(404).json({ message: "Aluno não encontrado." });
   }
 
   return res.json({ message: "Aluno removido com sucesso." });

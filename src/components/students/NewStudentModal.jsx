@@ -53,7 +53,7 @@ function NewStudentModal({ isOpen, onClose, onCreateStudent }) {
       (item) => item.day && item.time
     );
     if (normalizedSchedule.length === 0) {
-      setErrorMessage("Adicione ao menos um dia e horario de aula.");
+      setErrorMessage("Adicione ao menos um dia e horário de aula.");
       return;
     }
 
@@ -66,7 +66,7 @@ function NewStudentModal({ isOpen, onClose, onCreateStudent }) {
     });
 
     if (hasDuplicateSchedule) {
-      setErrorMessage("Existem horarios repetidos. Ajuste os dias/horarios.");
+      setErrorMessage("Existem horários repetidos. Ajuste os dias/horários.");
       return;
     }
 
@@ -77,7 +77,7 @@ function NewStudentModal({ isOpen, onClose, onCreateStudent }) {
         name: normalizedName,
         monthlyAmount: Number(formData.monthlyAmount) || 0,
         classDurationMinutes: Number(formData.classDurationMinutes) || 60,
-        studyFocus: "Sem conteudo definido.",
+        studyFocus: "Sem conteúdo definido.",
         schedule: normalizedSchedule
       });
 

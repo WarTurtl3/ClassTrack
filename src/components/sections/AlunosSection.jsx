@@ -43,7 +43,7 @@ function AlunosSection({ students, onUpdateStudent, onRemoveStudent }) {
     try {
       setActionError("");
       await onUpdateStudent(selectedStudent.id, {
-        studyFocus: focusDraft.trim() || "Sem conteudo definido."
+        studyFocus: focusDraft.trim() || "Sem conteúdo definido."
       });
       setIsEditingFocus(false);
     } catch (error) {
@@ -287,7 +287,7 @@ function AlunosSection({ students, onUpdateStudent, onRemoveStudent }) {
               )}
 
               <div className="focus-area">
-                <h4>Conteudo trabalhado</h4>
+                <h4>Conteúdo trabalhado</h4>
 
                 {isEditingFocus ? (
                   <>
@@ -305,7 +305,7 @@ function AlunosSection({ students, onUpdateStudent, onRemoveStudent }) {
                         Cancelar
                       </button>
                       <button type="button" className="primary-btn" onClick={saveFocus}>
-                        Salvar conteudo
+                        Salvar conteúdo
                       </button>
                     </div>
                   </>
@@ -313,7 +313,7 @@ function AlunosSection({ students, onUpdateStudent, onRemoveStudent }) {
                   <>
                     <p>{selectedStudent.studyFocus}</p>
                     <button type="button" className="primary-btn" onClick={openFocusEditor}>
-                      Incluir / Alterar conteudo
+                      Incluir / Alterar conteúdo
                     </button>
                   </>
                 )}
